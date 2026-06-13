@@ -1,0 +1,5 @@
+Method,NDCG@10,Precision@10,HR@10,Coverage,Avg Popularity
+Baseline CF,0.0773,0.0694,0.4539,0.0483,1881.3
+IPS-corrected CF,0.0703,0.0622,0.4216,0.0855,1708.2
+DR Causal (CATE only),0.0,0.0,0.0,0.0027,1.0
+IPS-MF + CATE (hybrid),0.0668,0.059,0.4044,0.0882,1608.3

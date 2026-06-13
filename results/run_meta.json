@@ -1,0 +1,40 @@
+{
+  "n_users": 6040,
+  "n_movies": 3706,
+  "n_factors": 64,
+  "top_k": 10,
+  "metrics": [
+    {
+      "Method": "Baseline CF",
+      "NDCG@10": 0.0773,
+      "Precision@10": 0.0694,
+      "HR@10": 0.4539,
+      "Coverage": 0.0483,
+      "Avg Popularity": 1881.3
+    },
+    {
+      "Method": "IPS-corrected CF",
+      "NDCG@10": 0.0703,
+      "Precision@10": 0.0622,
+      "HR@10": 0.4216,
+      "Coverage": 0.0855,
+      "Avg Popularity": 1708.2
+    },
+    {
+      "Method": "DR Causal (CATE only)",
+      "NDCG@10": 0.0,
+      "Precision@10": 0.0,
+      "HR@10": 0.0,
+      "Coverage": 0.0027,
+      "Avg Popularity": 1.0
+    },
+    {
+      "Method": "IPS-MF + CATE (hybrid)",
+      "NDCG@10": 0.0668,
+      "Precision@10": 0.059,
+      "HR@10": 0.4044,
+      "Coverage": 0.0882,
+      "Avg Popularity": 1608.3
+    }
+  ]
+}
